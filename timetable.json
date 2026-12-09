@@ -1,0 +1,28 @@
+
+{
+  "Monday": [
+    {"subject": "Math", "time": "09:00", "end": "10:00"},
+    {"subject": "English", "time": "10:15", "end": "11:15"},
+    {"subject": "Science", "time": "11:30", "end": "12:30"}
+  ],
+  "Tuesday": [
+    {"subject": "History", "time": "09:00", "end": "10:00"},
+    {"subject": "Art", "time": "10:15", "end": "11:15"},
+    {"subject": "PE", "time": "11:30", "end": "12:30"}
+  ],
+  "Wednesday": [
+    {"subject": "Biology", "time": "09:00", "end": "10:00"},
+    {"subject": "Chemistry", "time": "10:15", "end": "11:15"},
+    {"subject": "Physics", "time": "11:30", "end": "12:30"}
+  ],
+  "Thursday": [
+    {"subject": "Literature", "time": "09:00", "end": "10:00"},
+    {"subject": "Geography", "time": "10:15", "end": "11:15"},
+    {"subject": "Music", "time": "11:30", "end": "12:30"}
+  ],
+  "Friday": [
+    {"subject": "Computer Science", "time": "09:00", "end": "10:00"}
+  ],
+  "Saturday": [],
+  "Sunday": []
+}
