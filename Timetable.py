@@ -2,7 +2,13 @@ import json
 import smtplib
 from datetime import date, timedelta
 from email.message import EmailMessage
-from secret import EMAIL, APP_PASSWORD
+import os
+
+try:
+    from secret import EMAIL, APP_PASSWORD        # on my laptop
+except ImportError:
+    EMAIL = os.environ["EMAIL_ADDRESS"]            # on GitHub
+    APP_PASSWORD = os.environ["APP_PASSWORD"]
 
 # 1. INPUT EDGE: load timetable
 with open("timetable.json", "r") as f:
